@@ -45,3 +45,23 @@ function copyProperties(copy,org){
 	return copy;
 }
 ```
+### 封装私有变量（模块的基本写法）
+立即执行函数：将相关的属性和方法封装在一个函数作用域里面，可以达到不暴露私有成员的目的
+```
+var module = (function(){
+	var _count = 0;
+	var m1 = function(){
+		_count++;
+	}
+
+	var m2 = function(){
+		_count--;
+	} 
+
+	return {
+		m1:m1,
+		m2:m2
+	};
+})();
+```
+### 
