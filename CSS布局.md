@@ -9,3 +9,4 @@
 width: calc(100%-300px);
 ```
 - 利用 flexbox
+左右两栏通过 flex-basis 预设宽度，中间栏:flex=1 自动伸展
